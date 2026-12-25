@@ -4,4 +4,4 @@ line = "I wasn't burning your breakfast, I was giving it a dramatic backstory so
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt","w",encoding="utf-8") as f:
     f.write(line)
-# final line, within 200 chars
+# final line, within the 200-char limit
